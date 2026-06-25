@@ -1,0 +1,25 @@
+ALGORITHME Analyse Phrase
+DEBUT
+Ecrire “écrit une phrase ou un mot de t’en choix”
+    nb_caracteres := 0
+  nb mots := 1            nb voyelles := 0
+    REPETER
+        LIRE char actuel
+        nb caracteres := nb caracteres + 1
+
+        SI char actuel DANS ['a', 'e', 'i', 'o', 'u', 'y', 'A', 'E', 'I', 'O', 'U', 'Y'] ALORS
+            nb voyelles := nb voyelles + 1
+        FIN SI
+
+        SI char actuel = ' ' ALORS
+            nb mots := nb mots + 1
+        FIN SI
+
+    TANT QUE char actuel != '.'
+
+      AFFICHER "Longueur de la phrase : ", nb caractères
+    AFFICHER "Nombre de mots : ", nb mots
+    AFFICHER "Nombre de voyelles : ", nb voyelles
+FIN
+
+
